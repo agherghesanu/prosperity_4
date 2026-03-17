@@ -202,13 +202,3 @@ prosperity/
 └── trades_round_0_day_-2.csv
 ```
 
-## Credits
-
-Built for [IMC Prosperity 4](https://prosperity.imc.com/) (2026). Inspired by:
-- [jmerle/imc-prosperity-3-backtester](https://github.com/jmerle/imc-prosperity-3-backtester)
-- [TimoDiehm/imc-prosperity-3](https://github.com/TimoDiehm/imc-prosperity-3) (Frankfurt Hedgehogs, 2nd place global)
-- [jmerle/imc-prosperity-3-visualizer](https://github.com/jmerle/imc-prosperity-3-visualizer)
-
-## License
-
-MIT
